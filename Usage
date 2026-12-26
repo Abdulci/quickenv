@@ -1,9 +1,0 @@
-# run a command with variables from .env
-python3 quickenv.py python app.py
-
-# use a different file
-python3 quickenv.py -f .env.production ./server
-
-# print export statements (for sourcing)
-python3 quickenv.py --export
-# then: eval $(python3 quickenv.py --export)
