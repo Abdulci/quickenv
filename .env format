@@ -1,0 +1,4 @@
+# comments are ignored
+DATABASE_URL=postgres://localhost/db
+API_KEY="secret value"
+DEBUG=1
