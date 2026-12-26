@@ -57,14 +57,12 @@ def main():
 
     if args.export:
         for k, v in extra.items():
-            # basic shell-safe quoting
             print(f'export {k}="{v}"')
         return 0
 
     if not args.command:
         parser.error("No command given. Example: quickenv python app.py")
 
-    # merge with current environment (current wins if conflict? no — .env overrides)
     new_env = os.environ.copy()
     new_env.update(extra)
 
