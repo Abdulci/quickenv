@@ -9,11 +9,10 @@ Most projects need environment variables. `quickenv` does one job: read a `.env`
 ## Install
 
 ```bash
-# clone
-git clone https://github.com/YOUR_USERNAME/quickenv.git
+git clone https://github.com/Abdulci/quickenv.git
 cd quickenv
 
-# make it executable (optional)
+# optional
 chmod +x quickenv.py
 
 # or just run with python
